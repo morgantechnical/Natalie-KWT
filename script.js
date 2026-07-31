@@ -5,3 +5,4 @@ function calculator(){
      document.getElementById('result').textContent = 'Answer:'+answer;
 
 }   
+

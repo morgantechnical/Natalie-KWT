@@ -8,32 +8,55 @@
 </head>
 <body>
     <nav>
-        <h1>KWT</h1>
-        <ul>
-            <a href="#home"><li>HOME</li></a>
-            <a href="#about"><li>ABOUT</li></a>
-            <a href="#tour"><li>TOUR-PACKAGES</li></a>
-           <a href="#gallery"><li>WILDLIFE-GALLERY</li></a>
-            <a href="#prices"><li>TOUR-PRICES</li></a>
-           <a href="#calculator"><li>TRIP CALCULATOR</li></a> 
-            <a href="#booking"><li>BOOKING</li></a>
-        </ul>
-    </nav>
 
-    <!-- HOME -->
+    <h1 class="logo">🦁 KWT</h1>
+
+    <ul class="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#tour">Packages</a></li>
+
+        <li><a href="#gallery">Gallery</a></li>
+
+        <li><a href="#prices">Prices</a></li>
+
+        <li><a href="#calculator">Calculator</a></li>
+
+        <li><a href="#booking" class="book-btn">Book Now</a></li>
+
+    </ul>
+
+</nav>
+
+
+<!-- HOME SECTION -->
 <div class="home-section" id="home">
-    <div class="hometext"><h1>WELCOME TO KENYA WILDLIFE TOURS</h1>
-    <P>KWT is a National tourist attraction site in kenya.</P>
-    <p>It is filled with exquisid views and camping sites open for everyon to access and have a good time.</p>
-    <p>We offer affordable entry fees for both children and adults.</p>
-    <p>Begin following us from today henceforth to get new updates on what is new.</p>
-    <p>Make early bookings right now so that you dont't miss out on our fun experiences.</p>
-   </div>
-    
-    <div class="image-section">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKfWAHhrI8qLYx81eTJIouBLcmOZVkdSGRjIU8YaDF7Q&s=10">
+
+    <div class="hometext">
+        <h1>WELCOME TO KENYA WILDLIFE TOURS</h1>
+
+        <p>KWT is a national tourist attraction site in Kenya.</p>
+
+        <p>It is filled with exquisite views and camping sites open for everyone to access and have a good time.</p>
+
+        <p>We offer affordable entry fees for both children and adults.</p>
+
+        <p>Begin following us today to get updates on what's new.</p>
+
+        <p>Make early bookings right now so that you don't miss out on our fun experiences.</p>
     </div>
-</div>    
+
+    <div class="image-section">
+        <img class="hero-image"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKfWAHhrI8qLYx81eTJIouBLcmOZVkdSGRjIU8YaDF7Q&s=10"
+        alt="Kenya Wildlife">
+    </div>
+
+</div>
+
 
 <!-- ABOUT -->
  <div class="about-section" id="about">
@@ -111,24 +134,21 @@
     </table>
        
     </div>
-
-<!-- TRIP CALCULATOR -->
- <div class="calculator" id="calculator">
+<div class="calculator" id="calculator">
     <h1>TRIP CALCULATOR</h1>
 
-    <label for="firstNumber" >first number</label>
-    <input type="number" id="number1" placeholder="ENTER FIRST NUMBER" >
+    <label for="number1">First Number</label>
+    <input type="number" id="number1" placeholder="Enter first number">
 
-    <label for="secondNumber">second number</label>
-    <input type="number" id="number2" placeholder="ENTER SECOND NUMBER">
+    <label for="number2">Second Number</label>
+    <input type="number" id="number2" placeholder="Enter second number">
 
-     </div>
-     <button onclick="calculator()">=</button>
+    <button onclick="calculator()">=</button>
 
-     <h2 id="result">Answer:</h2>
- </div>
+    <h2 id="result">Answer:</h2>
 
- <script src="./script.js"></script>
+    <script src="./script.js"></script>
+</div>
 
 
  <!-- BOOKING SECTION -->
